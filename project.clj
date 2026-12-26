@@ -4,7 +4,7 @@
   :license {:name "EPL-2.0 OR GPL-2.0-or-later WITH Classpath-exception-2.0"
             :url "https://www.eclipse.org/legal/epl-2.0/"}
   :managed-dependencies [[com.datomic/client-cloud "1.0.138"]
-                         [funcool/promesa "12.2.0-848"]]
+                         [funcool/promesa "12.3.0-856"]]
   :dependencies [[org.clojure/clojure "1.12.8"]
                  [com.cognitect/anomalies "0.1.12"]
                  [com.datomic/client-cloud]
